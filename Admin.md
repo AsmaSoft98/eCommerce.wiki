@@ -1,0 +1,6 @@
+![](https://github.com/AsmaSoft98/eCommerce/blob/4cc3d6edd2f7ffb42a437cd70de356aae4ff1a67/Pictures/06.PNG)
+![](https://github.com/AsmaSoft98/eCommerce/blob/4cc3d6edd2f7ffb42a437cd70de356aae4ff1a67/Pictures/07.PNG)
+![](https://github.com/AsmaSoft98/eCommerce/blob/4cc3d6edd2f7ffb42a437cd70de356aae4ff1a67/Pictures/08.PNG)
+![](https://github.com/AsmaSoft98/eCommerce/blob/4cc3d6edd2f7ffb42a437cd70de356aae4ff1a67/Pictures/09.PNG)
+![](https://github.com/AsmaSoft98/eCommerce/blob/4cc3d6edd2f7ffb42a437cd70de356aae4ff1a67/Pictures/10.PNG)
+![](https://github.com/AsmaSoft98/eCommerce/blob/4cc3d6edd2f7ffb42a437cd70de356aae4ff1a67/Pictures/11.PNG)
